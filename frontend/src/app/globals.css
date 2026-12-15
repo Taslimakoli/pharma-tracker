@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #eaf4f4;
+  --color-brand-100: #d2e8e8;
+  --color-brand-200: #a9d3d3;
+  --color-brand-500: #1a7f87;
+  --color-brand-600: #0f6d74;
+  --color-brand-700: #0b5c63;
+  --color-brand-800: #094a50;
+  --color-brand-900: #07393d;
+  --color-mint: #8fe0d4;
+
+  --color-ink: #10262a;
+  --color-muted: #4a5f63;
+  --color-subtle: #6b7f83;
+  --color-line: #e2e8e9;
+  --color-canvas: #f6f8f8;
+
+  --color-ok: #15803d;
+  --color-ok-bg: #ecfdf3;
+  --color-warn: #a35200;
+  --color-warn-bg: #fff6e5;
+  --color-bad: #b91c1c;
+  --color-bad-bg: #fef1f1;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, "Segoe UI", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-white text-ink antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-600;
+  }
+  ::selection {
+    @apply bg-brand-100;
+  }
+}
+
+/* Printable pack-label sheet: only the sheet is printed. */
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+  body {
+    background: #fff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-sheet {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 4mm !important;
+  }
+  .print-label {
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+}

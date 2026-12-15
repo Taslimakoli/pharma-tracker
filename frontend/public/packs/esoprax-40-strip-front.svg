@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-labelledby="t">
+  <title id="t">Esoprax 40 strip of 10 capsules, front with blister pockets</title>
+  <defs>
+    <pattern id="seal" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 0 L5 5 M5 0 L0 5" stroke="#000000" stroke-opacity="0.15" stroke-width="0.55"/>
+      <path d="M2.5 0 V5" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="0.5"/>
+    </pattern>
+    <filter id="b1" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.2"/></filter>
+    <filter id="b3" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="b8" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="body"><rect x="16" y="16" width="688" height="282" rx="12"/></clipPath>
+    <radialGradient id="pillFill" cx="0.36" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#FBEDF3"/>
+      <stop offset="0.62" stop-color="#F6D3E1"/>
+      <stop offset="1" stop-color="#CFB1BD"/>
+    </radialGradient><radialGradient id="capFill" cx="0.36" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#DEA1BC"/>
+      <stop offset="0.62" stop-color="#AD1457"/>
+      <stop offset="1" stop-color="#911149"/>
+    </radialGradient>
+    <linearGradient id="alu" x1="0" y1="0" x2="1" y2="0.5">
+      <stop offset="0" stop-color="#C6CCD0"/>
+      <stop offset="0.28" stop-color="#EDF0F2"/>
+      <stop offset="0.5" stop-color="#CFD5D8"/>
+      <stop offset="0.72" stop-color="#F2F4F5"/>
+      <stop offset="1" stop-color="#B6BEC3"/>
+    </linearGradient>
+    <radialGradient id="dome" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="0.78" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#4E5A60" stop-opacity="0.4"/>
+    </radialGradient>
+    <mask id="noPockets">
+      <rect width="720" height="330" fill="#FFFFFF"/>
+      <rect x="57.8" y="33.5" width="54" height="106" rx="27" fill="#000000"/><rect x="195.39999999999998" y="33.5" width="54" height="106" rx="27" fill="#000000"/><rect x="333" y="33.5" width="54" height="106" rx="27" fill="#000000"/><rect x="470.59999999999997" y="33.5" width="54" height="106" rx="27" fill="#000000"/><rect x="608.1999999999999" y="33.5" width="54" height="106" rx="27" fill="#000000"/><rect x="57.8" y="174.5" width="54" height="106" rx="27" fill="#000000"/><rect x="195.39999999999998" y="174.5" width="54" height="106" rx="27" fill="#000000"/><rect x="333" y="174.5" width="54" height="106" rx="27" fill="#000000"/><rect x="470.59999999999997" y="174.5" width="54" height="106" rx="27" fill="#000000"/><rect x="608.1999999999999" y="174.5" width="54" height="106" rx="27" fill="#000000"/>
+    </mask>
+  </defs>
+
+  <rect x="24" y="28" width="680" height="282" rx="14" fill="#0B2B2E" opacity="0.30" filter="url(#b8)"/>
+  <g clip-path="url(#body)">
+    <rect x="16" y="16" width="688" height="282" fill="url(#alu)"/>
+    <rect x="16" y="16" width="688" height="282" fill="url(#seal)" mask="url(#noPockets)"/>
+    <path d="M153.6 16 V298 M291.2 16 V298 M428.79999999999995 16 V298 M566.4 16 V298 M16 157 H704" stroke="#5E6A70" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="2 2.6"/>
+
+    <rect x="62.8" y="40.5" width="52" height="104" rx="26" fill="#000000" opacity="0.2" filter="url(#b3)"/>
+    <rect x="59.8" y="35.5" width="50" height="102" rx="25" fill="#EEF1F3"/>
+    <g transform="rotate(-3 84.8 86.5)">
+      <rect x="69.8" y="47.5" width="36" height="88" rx="18" fill="#000000" opacity="0.26" filter="url(#b3)"/>
+      <path d="M66.8 89.5 v-29 a18 18 0 0 1 36 0 v29 z" fill="url(#capFill)"/>
+      <path d="M67.8 89.5 v23 a17 17 0 0 0 34 0 v-23 z" fill="url(#pillFill)"/>
+      <path d="M66.8 89.5 h36" stroke="#000000" stroke-opacity="0.22" stroke-width="1.2"/>
+      <rect x="66.8" y="42.5" width="36" height="87" rx="18" fill="none" stroke="#000000" stroke-opacity="0.18"/>
+      <rect x="72.8" y="49.5" width="6" height="68" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    </g>
+    <rect x="59.8" y="35.5" width="50" height="102" rx="25" fill="url(#dome)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8"/>
+    <rect x="57.8" y="33.5" width="54" height="106" rx="27" fill="none" stroke="#6F7B80" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="76.7" cy="59.22" rx="6.84" ry="7.04" fill="#FFFFFF" opacity="0.6" filter="url(#b1)"/>
+    <rect x="200.39999999999998" y="40.5" width="52" height="104" rx="26" fill="#000000" opacity="0.2" filter="url(#b3)"/>
+    <rect x="197.39999999999998" y="35.5" width="50" height="102" rx="25" fill="#EEF1F3"/>
+    <g transform="rotate(3 222.39999999999998 86.5)">
+      <rect x="207.39999999999998" y="47.5" width="36" height="88" rx="18" fill="#000000" opacity="0.26" filter="url(#b3)"/>
+      <path d="M204.39999999999998 89.5 v-29 a18 18 0 0 1 36 0 v29 z" fill="url(#capFill)"/>
+      <path d="M205.39999999999998 89.5 v23 a17 17 0 0 0 34 0 v-23 z" fill="url(#pillFill)"/>
+      <path d="M204.39999999999998 89.5 h36" stroke="#000000" stroke-opacity="0.22" stroke-width="1.2"/>
+      <rect x="204.39999999999998" y="42.5" width="36" height="87" rx="18" fill="none" stroke="#000000" stroke-opacity="0.18"/>
+      <rect x="210.39999999999998" y="49.5" width="6" height="68" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    </g>
+    <rect x="197.39999999999998" y="35.5" width="50" height="102" rx="25" fill="url(#dome)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8"/>
+    <rect x="195.39999999999998" y="33.5" width="54" height="106" rx="27" fill="none" stroke="#6F7B80" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="214.29999999999998" cy="59.22" rx="6.84" ry="7.04" fill="#FFFFFF" opacity="0.6" filter="url(#b1)"/>
+    <rect x="338" y="40.5" width="52" height="104" rx="26" fill="#000000" opacity="0.2" filter="url(#b3)"/>
+    <rect x="335" y="35.5" width="50" height="102" rx="25" fill="#EEF1F3"/>
+    <g transform="rotate(-3 360 86.5)">
+      <rect x="345" y="47.5" width="36" height="88" rx="18" fill="#000000" opacity="0.26" filter="url(#b3)"/>
+      <path d="M342 89.5 v-29 a18 18 0 0 1 36 0 v29 z" fill="url(#capFill)"/>
+      <path d="M343 89.5 v23 a17 17 0 0 0 34 0 v-23 z" fill="url(#pillFill)"/>
+      <path d="M342 89.5 h36" stroke="#000000" stroke-opacity="0.22" stroke-width="1.2"/>
+      <rect x="342" y="42.5" width="36" height="87" rx="18" fill="none" stroke="#000000" stroke-opacity="0.18"/>
+      <rect x="348" y="49.5" width="6" height="68" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    </g>
+    <rect x="335" y="35.5" width="50" height="102" rx="25" fill="url(#dome)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8"/>
+    <rect x="333" y="33.5" width="54" height="106" rx="27" fill="none" stroke="#6F7B80" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="351.9" cy="59.22" rx="6.84" ry="7.04" fill="#FFFFFF" opacity="0.6" filter="url(#b1)"/>
+    <rect x="475.59999999999997" y="40.5" width="52" height="104" rx="26" fill="#000000" opacity="0.2" filter="url(#b3)"/>
+    <rect x="472.59999999999997" y="35.5" width="50" height="102" rx="25" fill="#EEF1F3"/>
+    <g transform="rotate(3 497.59999999999997 86.5)">
+      <rect x="482.59999999999997" y="47.5" width="36" height="88" rx="18" fill="#000000" opacity="0.26" filter="url(#b3)"/>
+      <path d="M479.59999999999997 89.5 v-29 a18 18 0 0 1 36 0 v29 z" fill="url(#capFill)"/>
+      <path d="M480.59999999999997 89.5 v23 a17 17 0 0 0 34 0 v-23 z" fill="url(#pillFill)"/>
+      <path d="M479.59999999999997 89.5 h36" stroke="#000000" stroke-opacity="0.22" stroke-width="1.2"/>
+      <rect x="479.59999999999997" y="42.5" width="36" height="87" rx="18" fill="none" stroke="#000000" stroke-opacity="0.18"/>
+      <rect x="485.59999999999997" y="49.5" width="6" height="68" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    </g>
+    <rect x="472.59999999999997" y="35.5" width="50" height="102" rx="25" fill="url(#dome)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8"/>
+    <rect x="470.59999999999997" y="33.5" width="54" height="106" rx="27" fill="none" stroke="#6F7B80" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="489.49999999999994" cy="59.22" rx="6.84" ry="7.04" fill="#FFFFFF" opacity="0.6" filter="url(#b1)"/>
+    <rect x="613.1999999999999" y="40.5" width="52" height="104" rx="26" fill="#000000" opacity="0.2" filter="url(#b3)"/>
+    <rect x="610.1999999999999" y="35.5" width="50" height="102" rx="25" fill="#EEF1F3"/>
+    <g transform="rotate(-3 635.1999999999999 86.5)">
+      <rect x="620.1999999999999" y="47.5" width="36" height="88" rx="18" fill="#000000" opacity="0.26" filter="url(#b3)"/>
+      <path d="M617.1999999999999 89.5 v-29 a18 18 0 0 1 36 0 v29 z" fill="url(#capFill)"/>
+      <path d="M618.1999999999999 89.5 v23 a17 17 0 0 0 34 0 v-23 z" fill="url(#pillFill)"/>
+      <path d="M617.1999999999999 89.5 h36" stroke="#000000" stroke-opacity="0.22" stroke-width="1.2"/>
+      <rect x="617.1999999999999" y="42.5" width="36" height="87" rx="18" fill="none" stroke="#000000" stroke-opacity="0.18"/>
+      <rect x="623.1999999999999" y="49.5" width="6" height="68" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    </g>
+    <rect x="610.1999999999999" y="35.5" width="50" height="102" rx="25" fill="url(#dome)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8"/>
+    <rect x="608.1999999999999" y="33.5" width="54" height="106" rx="27" fill="none" stroke="#6F7B80" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="627.0999999999999" cy="59.22" rx="6.84" ry="7.04" fill="#FFFFFF" opacity="0.6" filter="url(#b1)"/>
+    <rect x="62.8" y="181.5" width="52" height="104" rx="26" fill="#000000" opacity="0.2" filter="url(#b3)"/>
+    <rect x="59.8" y="176.5" width="50" height="102" rx="25" fill="#EEF1F3"/>
+    <g transform="rotate(3 84.8 227.5)">
+      <rect x="69.8" y="188.5" width="36" height="88" rx="18" fill="#000000" opacity="0.26" filter="url(#b3)"/>
+      <path d="M66.8 230.5 v-29 a18 18 0 0 1 36 0 v29 z" fill="url(#capFill)"/>
+      <path d="M67.8 230.5 v23 a17 17 0 0 0 34 0 v-23 z" fill="url(#pillFill)"/>
+      <path d="M66.8 230.5 h36" stroke="#000000" stroke-opacity="0.22" stroke-width="1.2"/>
+      <rect x="66.8" y="183.5" width="36" height="87" rx="18" fill="none" stroke="#000000" stroke-opacity="0.18"/>
+      <rect x="72.8" y="190.5" width="6" height="68" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    </g>
+    <rect x="59.8" y="176.5" width="50" height="102" rx="25" fill="url(#dome)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8"/>
+    <rect x="57.8" y="174.5" width="54" height="106" rx="27" fill="none" stroke="#6F7B80" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="76.7" cy="200.22" rx="6.84" ry="7.04" fill="#FFFFFF" opacity="0.6" filter="url(#b1)"/>
+    <rect x="200.39999999999998" y="181.5" width="52" height="104" rx="26" fill="#000000" opacity="0.2" filter="url(#b3)"/>
+    <rect x="197.39999999999998" y="176.5" width="50" height="102" rx="25" fill="#EEF1F3"/>
+    <g transform="rotate(-3 222.39999999999998 227.5)">
+      <rect x="207.39999999999998" y="188.5" width="36" height="88" rx="18" fill="#000000" opacity="0.26" filter="url(#b3)"/>
+      <path d="M204.39999999999998 230.5 v-29 a18 18 0 0 1 36 0 v29 z" fill="url(#capFill)"/>
+      <path d="M205.39999999999998 230.5 v23 a17 17 0 0 0 34 0 v-23 z" fill="url(#pillFill)"/>
+      <path d="M204.39999999999998 230.5 h36" stroke="#000000" stroke-opacity="0.22" stroke-width="1.2"/>
+      <rect x="204.39999999999998" y="183.5" width="36" height="87" rx="18" fill="none" stroke="#000000" stroke-opacity="0.18"/>
+      <rect x="210.39999999999998" y="190.5" width="6" height="68" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    </g>
+    <rect x="197.39999999999998" y="176.5" width="50" height="102" rx="25" fill="url(#dome)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8"/>
+    <rect x="195.39999999999998" y="174.5" width="54" height="106" rx="27" fill="none" stroke="#6F7B80" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="214.29999999999998" cy="200.22" rx="6.84" ry="7.04" fill="#FFFFFF" opacity="0.6" filter="url(#b1)"/>
+    <rect x="338" y="181.5" width="52" height="104" rx="26" fill="#000000" opacity="0.2" filter="url(#b3)"/>
+    <rect x="335" y="176.5" width="50" height="102" rx="25" fill="#EEF1F3"/>
+    <g transform="rotate(3 360 227.5)">
+      <rect x="345" y="188.5" width="36" height="88" rx="18" fill="#000000" opacity="0.26" filter="url(#b3)"/>
+      <path d="M342 230.5 v-29 a18 18 0 0 1 36 0 v29 z" fill="url(#capFill)"/>
+      <path d="M343 230.5 v23 a17 17 0 0 0 34 0 v-23 z" fill="url(#pillFill)"/>
+      <path d="M342 230.5 h36" stroke="#000000" stroke-opacity="0.22" stroke-width="1.2"/>
+      <rect x="342" y="183.5" width="36" height="87" rx="18" fill="none" stroke="#000000" stroke-opacity="0.18"/>
+      <rect x="348" y="190.5" width="6" height="68" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    </g>
+    <rect x="335" y="176.5" width="50" height="102" rx="25" fill="url(#dome)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8"/>
+    <rect x="333" y="174.5" width="54" height="106" rx="27" fill="none" stroke="#6F7B80" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="351.9" cy="200.22" rx="6.84" ry="7.04" fill="#FFFFFF" opacity="0.6" filter="url(#b1)"/>
+    <rect x="475.59999999999997" y="181.5" width="52" height="104" rx="26" fill="#000000" opacity="0.2" filter="url(#b3)"/>
+    <rect x="472.59999999999997" y="176.5" width="50" height="102" rx="25" fill="#EEF1F3"/>
+    <g transform="rotate(-3 497.59999999999997 227.5)">
+      <rect x="482.59999999999997" y="188.5" width="36" height="88" rx="18" fill="#000000" opacity="0.26" filter="url(#b3)"/>
+      <path d="M479.59999999999997 230.5 v-29 a18 18 0 0 1 36 0 v29 z" fill="url(#capFill)"/>
+      <path d="M480.59999999999997 230.5 v23 a17 17 0 0 0 34 0 v-23 z" fill="url(#pillFill)"/>
+      <path d="M479.59999999999997 230.5 h36" stroke="#000000" stroke-opacity="0.22" stroke-width="1.2"/>
+      <rect x="479.59999999999997" y="183.5" width="36" height="87" rx="18" fill="none" stroke="#000000" stroke-opacity="0.18"/>
+      <rect x="485.59999999999997" y="190.5" width="6" height="68" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    </g>
+    <rect x="472.59999999999997" y="176.5" width="50" height="102" rx="25" fill="url(#dome)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8"/>
+    <rect x="470.59999999999997" y="174.5" width="54" height="106" rx="27" fill="none" stroke="#6F7B80" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="489.49999999999994" cy="200.22" rx="6.84" ry="7.04" fill="#FFFFFF" opacity="0.6" filter="url(#b1)"/>
+    <rect x="613.1999999999999" y="181.5" width="52" height="104" rx="26" fill="#000000" opacity="0.2" filter="url(#b3)"/>
+    <rect x="610.1999999999999" y="176.5" width="50" height="102" rx="25" fill="#EEF1F3"/>
+    <g transform="rotate(3 635.1999999999999 227.5)">
+      <rect x="620.1999999999999" y="188.5" width="36" height="88" rx="18" fill="#000000" opacity="0.26" filter="url(#b3)"/>
+      <path d="M617.1999999999999 230.5 v-29 a18 18 0 0 1 36 0 v29 z" fill="url(#capFill)"/>
+      <path d="M618.1999999999999 230.5 v23 a17 17 0 0 0 34 0 v-23 z" fill="url(#pillFill)"/>
+      <path d="M617.1999999999999 230.5 h36" stroke="#000000" stroke-opacity="0.22" stroke-width="1.2"/>
+      <rect x="617.1999999999999" y="183.5" width="36" height="87" rx="18" fill="none" stroke="#000000" stroke-opacity="0.18"/>
+      <rect x="623.1999999999999" y="190.5" width="6" height="68" rx="3" fill="#FFFFFF" opacity="0.5"/>
+    </g>
+    <rect x="610.1999999999999" y="176.5" width="50" height="102" rx="25" fill="url(#dome)" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.8"/>
+    <rect x="608.1999999999999" y="174.5" width="54" height="106" rx="27" fill="none" stroke="#6F7B80" stroke-opacity="0.45" stroke-width="1"/>
+    <ellipse cx="627.0999999999999" cy="200.22" rx="6.84" ry="7.04" fill="#FFFFFF" opacity="0.6" filter="url(#b1)"/>
+
+    <path d="M136 298 L336 16 H416 L216 298 Z" fill="#FFFFFF" opacity="0.14" filter="url(#b8)"/>
+  </g>
+  <rect x="16" y="16" width="688" height="282" rx="12" fill="none" stroke="#8A9498" stroke-width="1.2"/>
+  <rect x="17.5" y="17.5" width="685" height="279" rx="10.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1"/>
+</svg>

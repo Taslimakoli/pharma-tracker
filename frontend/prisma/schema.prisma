@@ -1,0 +1,31 @@
+// Off-chain store for Merkle proofs and verification scans.
+// Secrets are never stored here: only keccak256(secret) and its proof.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Batch {
+  batchCode   Int      @id
+  productSlug String
+  createdAt   DateTime @default(now())
+  packs       Pack[]
+}
+
+model Pack {
+  id              Int       @id @default(autoincrement())
+  batchCode       Int
+  serial          Int
+  codeHash        String    @unique
+  proof           Json
+  scanCount       Int       @default(0)
+  firstVerifiedAt DateTime?
+  batch           Batch     @relation(fields: [batchCode], references: [batchCode], onDelete: Cascade)
+
+  @@unique([batchCode, serial])
+}
