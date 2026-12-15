@@ -21,5 +21,3 @@ main().catch((error) => {
   console.error(error);
   process.exitCode = 1;
 });
-
-// 0x4Fa75533D29de7941a9229E9b40731F61b7b33fA
